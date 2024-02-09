@@ -12,10 +12,10 @@ All services should be written prior to writing the state.
 The state of all objects is stored in the state folder under the associated object state.<br>
 _i.e. <br>
 app <br>
-&nbsp;&nbsp;&nbsp;-> state <br>
+&nbsp;&nbsp;&nbsp;-> interfaces<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-> models<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-> books <br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;->book.model.ts<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-> book.model.ts<br>
 &nbsp;&nbsp;&nbsp;-> state <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-> books <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-> books.actions.ts <br>
