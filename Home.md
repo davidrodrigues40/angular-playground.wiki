@@ -2,8 +2,8 @@
 This is a sample project for state management.  It was originally designed using ngrx for all state management, however, we have converted most features to signals.
 
 # Structure
-## Model
-The models are stored under the model folder.
+## Models
+The models are stored under the interfaces/models folder.
 
 ## Service
 All services should be written prior to writing the state.
