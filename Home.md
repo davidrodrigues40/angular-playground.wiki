@@ -13,6 +13,10 @@ The state of all objects is stored in the state folder under the associated obje
 _i.e. <br>
 app <br>
 &nbsp;&nbsp;&nbsp;-> state <br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-> models<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-> books <br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;->book.model.ts<br>
+&nbsp;&nbsp;&nbsp;-> state <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-> books <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-> books.actions.ts <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-> books.effects.ts <br>
