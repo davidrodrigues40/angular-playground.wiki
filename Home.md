@@ -1,10 +1,9 @@
 # angular-ngrx
-This is a sample project for Angular ngrx.
+This is a sample project for state management.  It was originally designed using ngrx for all state management, however, we have converted most features to signals.
 
 # Structure
 ## Model
-The models are stored under the associated state folder. <br>
-_i.e. app -> state -> books -> models_
+The models are stored under the model folder.
 
 ## Service
 All services should be written prior to writing the state.
@@ -39,7 +38,7 @@ When the ofType action is dispatched/called the appropriate action is performed 
 ### Selectors
 Selectors are ways of retrieving data from the state.
 
-# Steps to create a feature using an API.
+# Steps to create a feature using an API and ngrx.
 1. Create model.
 1. Create the service and needed methods.
 1. Create the actions for all the methods.
