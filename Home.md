@@ -15,7 +15,7 @@ app <br>
 &nbsp;&nbsp;&nbsp;-> interfaces<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-> models<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-> books <br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-> book.model.ts<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-> book.ts<br>
 &nbsp;&nbsp;&nbsp;-> state <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-> books <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-> books.actions.ts <br>
